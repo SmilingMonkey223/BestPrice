@@ -712,7 +712,20 @@ class WorldState:
 
 		var sn_arr: Array = []
 		for sn in salvage_nodes:
-			sn_arr.append(sn.duplicate(true))
+			var sn_c: Dictionary = sn.duplicate(true)
+			for ik in ["scrap", "alloys", "essence_shards"]:
+				if sn_c.has(ik):
+					sn_c[ik] = int(sn_c[ik])
+			sn_arr.append(sn_c)
+
+		var out_copy: Dictionary = outpost.duplicate(true)
+		if out_copy.has("recruit_cost"):
+			out_copy["recruit_cost"] = int(out_copy["recruit_cost"])
+
+		var rg_copy: Dictionary = rift_gate.duplicate(true)
+		for rk in ["wave", "max_waves"]:
+			if rg_copy.has(rk):
+				rg_copy[rk] = int(rg_copy[rk])
 
 		var echo_arr: Array = []
 		for ed in echo_drops:
@@ -740,11 +753,11 @@ class WorldState:
 			"units": unit_dicts,
 			"squad_ids": sq_copy,
 			"projectiles": proj_arr,
-			"outpost": outpost.duplicate(true),
+			"outpost": out_copy,
 			"shadow_zones": sz_arr,
 			"salvage_nodes": sn_arr,
 			"relic_cache": relic_cache.duplicate(true),
-			"rift_gate": rift_gate.duplicate(true),
+			"rift_gate": rg_copy,
 			"echo_drops": echo_arr,
 			"rival": rival.to_dict(),
 			"rumors": rumor_arr,
@@ -803,6 +816,8 @@ class WorldState:
 		var raw_outpost: Variant = d.get("outpost", {})
 		if typeof(raw_outpost) == TYPE_DICTIONARY:
 			w.outpost = raw_outpost.duplicate(true)
+			if w.outpost.has("recruit_cost"):
+				w.outpost["recruit_cost"] = int(w.outpost["recruit_cost"])
 
 		var raw_sz: Variant = d.get("shadow_zones", [])
 		if typeof(raw_sz) == TYPE_ARRAY:
@@ -814,7 +829,11 @@ class WorldState:
 		if typeof(raw_sn) == TYPE_ARRAY:
 			for sn in raw_sn:
 				if typeof(sn) == TYPE_DICTIONARY:
-					w.salvage_nodes.append(sn.duplicate(true))
+					var sn_c: Dictionary = sn.duplicate(true)
+					for ik in ["scrap", "alloys", "essence_shards"]:
+						if sn_c.has(ik):
+							sn_c[ik] = int(sn_c[ik])
+					w.salvage_nodes.append(sn_c)
 
 		var raw_rc: Variant = d.get("relic_cache", {})
 		if typeof(raw_rc) == TYPE_DICTIONARY:
@@ -823,6 +842,9 @@ class WorldState:
 		var raw_rg: Variant = d.get("rift_gate", {})
 		if typeof(raw_rg) == TYPE_DICTIONARY:
 			w.rift_gate = raw_rg.duplicate(true)
+			for rk in ["wave", "max_waves"]:
+				if w.rift_gate.has(rk):
+					w.rift_gate[rk] = int(w.rift_gate[rk])
 
 		var raw_echo: Variant = d.get("echo_drops", [])
 		if typeof(raw_echo) == TYPE_ARRAY:

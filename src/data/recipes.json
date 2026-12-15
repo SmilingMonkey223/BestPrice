@@ -1,0 +1,68 @@
+{
+  "craft_monoblade": {
+    "id": "craft_monoblade",
+    "result_def_id": "monoblade",
+    "slot": "weapon",
+    "name": "Forge Monoblade",
+    "description": "Shape a fast monofilament blade with steady bleed output.",
+    "scrap_cost": 25,
+    "alloy_cost": 3,
+    "essence_cost": 0,
+    "allow_rift_core": true
+  },
+  "craft_rail_carbine": {
+    "id": "craft_rail_carbine",
+    "result_def_id": "rail_carbine",
+    "slot": "weapon",
+    "name": "Forge Rail-Carbine",
+    "description": "Assemble a 6-round armor-piercing magnetic carbine.",
+    "scrap_cost": 35,
+    "alloy_cost": 5,
+    "essence_cost": 4,
+    "allow_rift_core": true
+  },
+  "craft_essence_conduit": {
+    "id": "craft_essence_conduit",
+    "result_def_id": "essence_conduit",
+    "slot": "weapon",
+    "name": "Forge Essence Conduit",
+    "description": "Bind resonant crystals into a +28% spell power channeler.",
+    "scrap_cost": 28,
+    "alloy_cost": 4,
+    "essence_cost": 10,
+    "allow_rift_core": true
+  },
+  "craft_ash_plate": {
+    "id": "craft_ash_plate",
+    "result_def_id": "ash_plate_armor",
+    "slot": "armor",
+    "name": "Forge Ash-Plate Armor",
+    "description": "Hammer slag-hardened limb plating granting +9.5 armor mitigation.",
+    "scrap_cost": 35,
+    "alloy_cost": 6,
+    "essence_cost": 4,
+    "allow_rift_core": true
+  },
+  "craft_rift_monoblade": {
+    "id": "craft_rift_monoblade",
+    "result_def_id": "rift_monoblade",
+    "slot": "weapon",
+    "name": "Forge Rift Monoblade",
+    "description": "Temper a high-tier shear blade dealing 27 damage and 4.2 bleed on hit.",
+    "scrap_cost": 55,
+    "alloy_cost": 9,
+    "essence_cost": 18,
+    "allow_rift_core": true
+  },
+  "craft_fate_aegis": {
+    "id": "craft_fate_aegis",
+    "result_def_id": "fate_aegis_relic",
+    "slot": "relic",
+    "name": "Forge Fate Aegis Relic",
+    "description": "Calibrate a defensive reliquary yielding +4.5 armor and +20% spell power.",
+    "scrap_cost": 40,
+    "alloy_cost": 6,
+    "essence_cost": 16,
+    "allow_rift_core": true
+  }
+}

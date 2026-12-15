@@ -1,0 +1,67 @@
+{
+  "umbral_veil": {
+    "id": "umbral_veil",
+    "name": "Umbral Veil",
+    "flaw_id": "ash_blind",
+    "description": "+25% attack damage inside shadows or during Shadow Step ambush; -25% Shadow Step cooldown.",
+    "spells": [
+      "shadow_step",
+      "arc_lance",
+      "siphon_ward"
+    ],
+    "playable": true,
+    "passive_bonuses": {
+      "shadow_ambush_damage_mult": 1.25,
+      "shadow_step_cooldown_mult": 0.75
+    }
+  },
+  "crimson_conduit": {
+    "id": "crimson_conduit",
+    "name": "Crimson Conduit",
+    "flaw_id": "glass_pulse",
+    "description": "+25 max Essence and +20% Essence regen.",
+    "spells": [
+      "shadow_step",
+      "arc_lance",
+      "siphon_ward"
+    ],
+    "playable": true,
+    "passive_bonuses": {
+      "max_essence_bonus": 25.0,
+      "essence_regen_mult": 1.20
+    }
+  },
+  "aegis_bulwark": {
+    "id": "aegis_bulwark",
+    "name": "Aegis Bulwark",
+    "flaw_id": "iron_oath",
+    "description": "+15% limb max HP and +15 Ward Shield on combat start.",
+    "spells": [
+      "shadow_step",
+      "arc_lance",
+      "siphon_ward"
+    ],
+    "playable": true,
+    "passive_bonuses": {
+      "limb_hp_mult": 1.15,
+      "combat_start_ward": 15.0
+    }
+  },
+  "solar_sovereign": {
+    "id": "solar_sovereign",
+    "name": "Solar Sovereign",
+    "flaw_id": "hubris_beacon",
+    "description": "+15% attack and spell output, +10 max Essence, and +12 Ward Shield on combat start.",
+    "spells": [
+      "arc_lance",
+      "siphon_ward"
+    ],
+    "playable": false,
+    "passive_bonuses": {
+      "attack_damage_mult": 1.15,
+      "spell_power_mult": 1.15,
+      "max_essence_bonus": 10.0,
+      "combat_start_ward": 12.0
+    }
+  }
+}

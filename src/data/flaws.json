@@ -1,0 +1,45 @@
+{
+  "ash_blind": {
+    "id": "ash_blind",
+    "name": "Ash-Blind",
+    "description": "Sight range reduced by 30% outside shadow cover; +60% limb & essence regen inside shadows.",
+    "rule_tag": "ash_blind",
+    "params": {
+      "outside_sight_mult": 0.70,
+      "shadow_regen_mult": 1.60
+    }
+  },
+  "glass_pulse": {
+    "id": "glass_pulse",
+    "name": "Glass Pulse",
+    "description": "+35% spell output; every cast inflicts 3.0 chest damage and 1.2 chest bleed.",
+    "rule_tag": "glass_pulse",
+    "params": {
+      "spell_power_mult": 1.35,
+      "self_chest_damage": 3.0,
+      "self_chest_bleed": 1.2
+    }
+  },
+  "iron_oath": {
+    "id": "iron_oath",
+    "name": "Iron Oath",
+    "description": "+25% damage mitigation; cannot flee below 40% vital HP while an ally within 650px is downed.",
+    "rule_tag": "iron_oath",
+    "params": {
+      "damage_taken_mult": 0.75,
+      "damage_mitigation": 0.25,
+      "flee_lock_vital_ratio": 0.40,
+      "ally_ko_radius": 650.0
+    }
+  },
+  "hubris_beacon": {
+    "id": "hubris_beacon",
+    "name": "Hubris Beacon",
+    "description": "Broadcasts Foresight resonance across the wastes; cannot retreat from rivals.",
+    "rule_tag": "hubris_beacon",
+    "params": {
+      "broadcast_foresight": true,
+      "no_retreat_from_rivals": true
+    }
+  }
+}

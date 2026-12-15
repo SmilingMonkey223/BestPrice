@@ -1,0 +1,252 @@
+{
+  "map_width": 4000.0,
+  "map_height": 4000.0,
+  "player_spawn": [720.0, 2000.0],
+  "rival_spawn": [860.0, 1780.0],
+  "recruit_spawn": {
+    "archetype_id": "kaelen_recruit",
+    "pos": [640.0, 1910.0],
+    "recruit_cost_scrap": 45
+  },
+  "outpost": {
+    "id": "cinderwatch_outpost",
+    "name": "Cinderwatch Ash-Outpost",
+    "pos": [720.0, 2000.0],
+    "radius": 270.0,
+    "safe_zone": true,
+    "heal_mult": 4.0,
+    "recruit_cost": 45,
+    "recruit_hired": false,
+    "forge_pos": [650.0, 2080.0],
+    "trader_pos": [800.0, 2070.0],
+    "board_pos": [730.0, 1890.0]
+  },
+  "shadow_zones": [
+    {
+      "id": "shadow_west_bridge",
+      "name": "Collapsed Span Shadow",
+      "pos": [1240.0, 1920.0],
+      "radius": 175.0
+    },
+    {
+      "id": "shadow_north_trench",
+      "name": "Turbine Husk Shade",
+      "pos": [1760.0, 1460.0],
+      "radius": 190.0
+    },
+    {
+      "id": "shadow_south_foundry",
+      "name": "Foundry Rib Shadow",
+      "pos": [1820.0, 2480.0],
+      "radius": 185.0
+    },
+    {
+      "id": "shadow_wastes_heart",
+      "name": "Titan Vertebrae Gloom",
+      "pos": [2320.0, 1980.0],
+      "radius": 200.0
+    },
+    {
+      "id": "shadow_cache_approach",
+      "name": "Vault Pylon Shadow",
+      "pos": [2790.0, 1240.0],
+      "radius": 180.0
+    },
+    {
+      "id": "shadow_rift_approach",
+      "name": "Rift Spire Umbra",
+      "pos": [2820.0, 2780.0],
+      "radius": 190.0
+    }
+  ],
+  "salvage_nodes": [
+    {
+      "id": "salvage_outpost_north",
+      "name": "Rusted Convoy Hull",
+      "pos": [1060.0, 1780.0],
+      "radius": 38.0,
+      "scrap": 24,
+      "alloys": 3,
+      "essence_shards": 4,
+      "salvage_time": 2.0,
+      "claimed": false,
+      "looted": false,
+      "depleted": false
+    },
+    {
+      "id": "salvage_outpost_south",
+      "name": "Derelict Walker Chassis",
+      "pos": [1140.0, 2240.0],
+      "radius": 38.0,
+      "scrap": 22,
+      "alloys": 3,
+      "essence_shards": 6,
+      "salvage_time": 2.0,
+      "claimed": false,
+      "looted": false,
+      "depleted": false
+    },
+    {
+      "id": "salvage_wastes_nw",
+      "name": "Shattered Rail Turret",
+      "pos": [1620.0, 1340.0],
+      "radius": 40.0,
+      "scrap": 28,
+      "alloys": 4,
+      "essence_shards": 6,
+      "salvage_time": 2.2,
+      "claimed": false,
+      "looted": false,
+      "depleted": false
+    },
+    {
+      "id": "salvage_wastes_mid",
+      "name": "Ash-Buried Harvester",
+      "pos": [2040.0, 2040.0],
+      "radius": 42.0,
+      "scrap": 32,
+      "alloys": 5,
+      "essence_shards": 8,
+      "salvage_time": 2.4,
+      "claimed": false,
+      "looted": false,
+      "depleted": false
+    },
+    {
+      "id": "salvage_wastes_sw",
+      "name": "Arc-Capacitor Wreck",
+      "pos": [1680.0, 2680.0],
+      "radius": 40.0,
+      "scrap": 26,
+      "alloys": 4,
+      "essence_shards": 10,
+      "salvage_time": 2.2,
+      "claimed": false,
+      "looted": false,
+      "depleted": false
+    },
+    {
+      "id": "salvage_cache_ridge",
+      "name": "Vault Supply Crate",
+      "pos": [2680.0, 960.0],
+      "radius": 40.0,
+      "scrap": 34,
+      "alloys": 6,
+      "essence_shards": 10,
+      "salvage_time": 2.4,
+      "claimed": false,
+      "looted": false,
+      "depleted": false
+    },
+    {
+      "id": "salvage_rift_trench",
+      "name": "Rift Pylon Debris",
+      "pos": [2660.0, 3020.0],
+      "radius": 40.0,
+      "scrap": 34,
+      "alloys": 6,
+      "essence_shards": 14,
+      "salvage_time": 2.5,
+      "claimed": false,
+      "looted": false,
+      "depleted": false
+    }
+  ],
+  "patrols": [
+    {
+      "id": "patrol_scavengers",
+      "name": "Ash Scavenger Pack",
+      "region": "Scrap Wastes",
+      "pos": [1520.0, 1780.0],
+      "patrol_radius": 220.0,
+      "archetypes": [
+        "ash_scavenger",
+        "ash_scavenger",
+        "cinder_hound"
+      ]
+    },
+    {
+      "id": "patrol_raiders",
+      "name": "Rail Raider Squad",
+      "region": "Scrap Wastes",
+      "pos": [1960.0, 1620.0],
+      "patrol_radius": 240.0,
+      "archetypes": [
+        "rail_raider",
+        "ash_scavenger",
+        "rail_raider"
+      ]
+    },
+    {
+      "id": "patrol_hounds",
+      "name": "Cinder Hound Pack",
+      "region": "Scrap Wastes",
+      "pos": [1940.0, 2380.0],
+      "patrol_radius": 250.0,
+      "archetypes": [
+        "cinder_hound",
+        "cinder_hound",
+        "ash_scavenger"
+      ]
+    },
+    {
+      "id": "patrol_stalker_elite",
+      "name": "Wastes Stalker Hunting Party",
+      "region": "Scrap Wastes",
+      "pos": [2480.0, 2020.0],
+      "patrol_radius": 260.0,
+      "archetypes": [
+        "wastes_stalker_elite",
+        "rail_raider",
+        "cinder_hound"
+      ]
+    }
+  ],
+  "relic_cache": {
+    "id": "hidden_relic_cache",
+    "name": "Hidden Relic Cache",
+    "pos": [3150.0, 980.0],
+    "radius": 52.0,
+    "claimed": false,
+    "claimed_by": "",
+    "guards": [
+      "relic_sentinel",
+      "relic_warden_elite"
+    ],
+    "reward_item_def_id": "rift_carapace",
+    "reward_item_rarity": "Rare",
+    "reward_scrap": 45,
+    "reward_alloys": 8,
+    "reward_essence_shards": 20,
+    "reward_fate": 25
+  },
+  "rift_gate": {
+    "id": "minor_rift_gate",
+    "name": "Minor Rift Gate",
+    "pos": [3220.0, 3050.0],
+    "radius": 64.0,
+    "state": "IDLE",
+    "active": false,
+    "cleared": false,
+    "first_clear_done": false,
+    "cleared_by": "",
+    "wave": 0,
+    "max_waves": 2,
+    "boss_id": "",
+    "wave_enemy_ids": [],
+    "wave_1_enemies": [
+      "rift_shade",
+      "rift_shade",
+      "rift_skirmisher"
+    ],
+    "wave_2_enemies": [
+      "hollow_warden_boss",
+      "rift_shade",
+      "rift_skirmisher"
+    ],
+    "reward_rift_cores": 1,
+    "reward_essence_shards": 30,
+    "reward_fate": 40,
+    "guaranteed_echo_archetype": "warden_echo"
+  }
+}

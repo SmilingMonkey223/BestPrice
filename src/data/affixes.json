@@ -1,0 +1,166 @@
+{
+  "affixes": [
+    {
+      "id": "honed_edge",
+      "name": "Honed",
+      "slot_filter": "weapon",
+      "stat": "damage",
+      "min_val": 2.0,
+      "max_val": 5.5,
+      "rarity_min": "Uncommon"
+    },
+    {
+      "id": "serrated_barb",
+      "name": "Serrated",
+      "slot_filter": "weapon",
+      "stat": "bleed_on_hit",
+      "min_val": 0.7,
+      "max_val": 2.0,
+      "rarity_min": "Uncommon"
+    },
+    {
+      "id": "ap_chamber",
+      "name": "Armor-Splitting",
+      "slot_filter": "weapon",
+      "stat": "armor_pen",
+      "min_val": 0.05,
+      "max_val": 0.14,
+      "rarity_min": "Rare"
+    },
+    {
+      "id": "hair_trigger",
+      "name": "Swift",
+      "slot_filter": "weapon",
+      "stat": "attack_cooldown",
+      "min_val": -0.09,
+      "max_val": -0.03,
+      "rarity_min": "Rare"
+    },
+    {
+      "id": "long_pattern",
+      "name": "Extended",
+      "slot_filter": "weapon",
+      "stat": "attack_range",
+      "min_val": 8.0,
+      "max_val": 28.0,
+      "rarity_min": "Uncommon"
+    },
+    {
+      "id": "riveted_plate",
+      "name": "Reinforced",
+      "slot_filter": "armor",
+      "stat": "armor_bonus",
+      "min_val": 1.5,
+      "max_val": 4.5,
+      "rarity_min": "Uncommon"
+    },
+    {
+      "id": "slag_warding",
+      "name": "Slag-Warded",
+      "slot_filter": "armor",
+      "stat": "armor_bonus",
+      "min_val": 3.0,
+      "max_val": 6.5,
+      "rarity_min": "Epic"
+    },
+    {
+      "id": "resonant_core",
+      "name": "Resonant",
+      "slot_filter": "relic",
+      "stat": "spell_power_bonus",
+      "min_val": 0.05,
+      "max_val": 0.14,
+      "rarity_min": "Uncommon"
+    },
+    {
+      "id": "bastion_sigil",
+      "name": "Bastion",
+      "slot_filter": "relic",
+      "stat": "armor_bonus",
+      "min_val": 1.2,
+      "max_val": 3.5,
+      "rarity_min": "Rare"
+    },
+    {
+      "id": "arcanotech_coil",
+      "name": "Arcanotech",
+      "slot_filter": "any",
+      "stat": "spell_power_bonus",
+      "min_val": 0.04,
+      "max_val": 0.12,
+      "rarity_min": "Rare"
+    }
+  ],
+  "runes": {
+    "ember_weave": {
+      "id": "ember_weave",
+      "name": "Ember-Weave Rune",
+      "description": "Sockets thermal filament into gear: +3.5 damage and +1.2 bleed on hit.",
+      "slot_filter": "any",
+      "bonuses": {
+        "damage_bonus": 3.5,
+        "bleed_on_hit": 1.2
+      },
+      "value_scrap": 24
+    },
+    "phase_weave": {
+      "id": "phase_weave",
+      "name": "Phase-Weave Rune",
+      "description": "Aligns phase harmonics: +10% armor penetration, -8% attack cooldown, +12px range.",
+      "slot_filter": "any",
+      "bonuses": {
+        "armor_pen_bonus": 0.10,
+        "attack_cooldown_mult": 0.92,
+        "attack_range": 12.0
+      },
+      "value_scrap": 28
+    },
+    "siphon_weave": {
+      "id": "siphon_weave",
+      "name": "Siphon-Weave Rune",
+      "description": "Stabilizes Essence flow: +12% spell power, +2.0 armor, +2.5 Essence restored per hit.",
+      "slot_filter": "any",
+      "bonuses": {
+        "spell_power_bonus": 0.12,
+        "armor_bonus": 2.0,
+        "essence_on_hit": 2.5
+      },
+      "value_scrap": 28
+    }
+  },
+  "egos": {
+    "ash_hungry": {
+      "id": "ash_hungry",
+      "name": "Ash-Hungry",
+      "description": "Sentient forge-ego: +6.0 damage, +1.8 bleed on hit, and restores 4.0 HP to the bearer's most damaged limb on hit.",
+      "slot_filter": "any",
+      "bonuses": {
+        "damage_bonus": 6.0,
+        "bleed_on_hit": 1.8,
+        "lifesteal_on_hit": 4.0
+      }
+    },
+    "fate_severer": {
+      "id": "fate_severer",
+      "name": "Fate-Severer",
+      "description": "Sentient forge-ego: +18% armor penetration, +15% spell power, and +20% bonus damage vs. Awakened or Rival targets.",
+      "slot_filter": "any",
+      "bonuses": {
+        "armor_pen_bonus": 0.18,
+        "spell_power_bonus": 0.15,
+        "vs_awakened_mult": 1.20
+      }
+    },
+    "ward_breaker": {
+      "id": "ward_breaker",
+      "name": "Ward-Breaker",
+      "description": "Sentient forge-ego: +4.5 armor, +15% spell power, and strikes deal 2.0x damage to Ward Shields.",
+      "slot_filter": "any",
+      "bonuses": {
+        "armor_bonus": 4.5,
+        "spell_power_bonus": 0.15,
+        "shield_damage_mult": 2.0
+      }
+    }
+  }
+}

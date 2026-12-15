@@ -1,0 +1,41 @@
+{
+  "shadow_step": {
+    "id": "shadow_step",
+    "name": "Shadow Step",
+    "description": "Blink-dash up to 320px toward the target point, slipping into an Ambush window for follow-up strikes.",
+    "essence_cost": 14.0,
+    "cooldown": 4.5,
+    "range": 320.0,
+    "kind": "dash",
+    "power": 0.0,
+    "armor_pen": 0.0,
+    "radius": 0.0,
+    "shield_amount": 0.0
+  },
+  "arc_lance": {
+    "id": "arc_lance",
+    "name": "Arc Lance",
+    "description": "Discharge a piercing arcanotech beam 460px downrange, dealing 38 damage with 55% armor penetration across a 28px corridor.",
+    "essence_cost": 20.0,
+    "cooldown": 5.5,
+    "range": 460.0,
+    "kind": "line_beam",
+    "power": 38.0,
+    "armor_pen": 0.55,
+    "radius": 28.0,
+    "shield_amount": 0.0
+  },
+  "siphon_ward": {
+    "id": "siphon_ward",
+    "name": "Siphon Ward",
+    "description": "Unleash a 200px essence pulse dealing 24 damage (20% armor pen) to nearby foes while raising a 48-point Ward Shield.",
+    "essence_cost": 22.0,
+    "cooldown": 7.0,
+    "range": 200.0,
+    "kind": "ward_drain",
+    "power": 24.0,
+    "armor_pen": 0.20,
+    "radius": 200.0,
+    "shield_amount": 48.0
+  }
+}
