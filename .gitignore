@@ -1,0 +1,8 @@
+tools/
+.artifacts/
+.godot/
+*.tmp
+*.log
+user_saves/
+*.pyc
+__pycache__/
