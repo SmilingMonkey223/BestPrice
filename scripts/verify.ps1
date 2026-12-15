@@ -32,7 +32,14 @@ if (-not $GodotBin) {
     Write-Host ("[SETUP] Godot {0} not found. Installing into tools\godot\ ..." -f $GodotVersion)
     New-Item -ItemType Directory -Force -Path $ToolsDir | Out-Null
     $ZipPath = Join-Path $ToolsDir 'godot_win64.zip'
-    Invoke-WebRequest -Uri $GodotZipUrl -OutFile $ZipPath
+    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    $OldProgress = $ProgressPreference
+    $ProgressPreference = 'SilentlyContinue'
+    try {
+        Invoke-WebRequest -Uri $GodotZipUrl -OutFile $ZipPath -UseBasicParsing
+    } finally {
+        $ProgressPreference = $OldProgress
+    }
     Expand-Archive -Path $ZipPath -DestinationPath $ToolsDir -Force
     Remove-Item -Force $ZipPath
     if (Test-Path $GodotConsole) {

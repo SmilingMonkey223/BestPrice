@@ -21,7 +21,7 @@ def analyze_image(path: str) -> tuple[int, int, float, int]:
     with Image.open(path) as img:
         rgb = img.convert("RGB")
         w, h = rgb.size
-        pixels = list(rgb.getdata())
+        pixels = list(rgb.get_flattened_data()) if hasattr(rgb, "get_flattened_data") else list(rgb.getdata())
     n = len(pixels)
     if n == 0:
         return w, h, 0.0, 0

@@ -28,7 +28,14 @@ if (-not $GodotBin) {
     Write-Host ("[SETUP] Downloading Godot {0} for Windows into tools\godot\ ..." -f $GodotVersion)
     New-Item -ItemType Directory -Force -Path $ToolsDir | Out-Null
     $ZipPath = Join-Path $ToolsDir 'godot_win64.zip'
-    Invoke-WebRequest -Uri $GodotZipUrl -OutFile $ZipPath
+    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    $OldProgress = $ProgressPreference
+    $ProgressPreference = 'SilentlyContinue'
+    try {
+        Invoke-WebRequest -Uri $GodotZipUrl -OutFile $ZipPath -UseBasicParsing
+    } finally {
+        $ProgressPreference = $OldProgress
+    }
     Expand-Archive -Path $ZipPath -DestinationPath $ToolsDir -Force
     Remove-Item -Force $ZipPath
     if (Test-Path $GodotGui) {
@@ -36,9 +43,12 @@ if (-not $GodotBin) {
     } elseif (Test-Path $GodotConsole) {
         $GodotBin = $GodotConsole
     } else {
-        $FoundExe = Get-ChildItem -Path $ToolsDir -Filter '*.exe' | Select-Object -First 1
+        $FoundExe = Get-ChildItem -Path $ToolsDir -Filter '*.exe' | Where-Object { $_.Name -notlike '*console*' } | Select-Object -First 1
         if (-not $FoundExe) {
-            throw 'Failed to locate Godot Windows executable after extraction.'
+            $FoundExe = Get-ChildItem -Path $ToolsDir -Filter '*.exe' | Select-Object -First 1
+        }
+        if (-not $FoundExe) {
+            throw 'Failed to locate Godot Windows executable after extracting zip.'
         }
         $GodotBin = $FoundExe.FullName
     }
@@ -46,7 +56,11 @@ if (-not $GodotBin) {
 
 $CacheFile = Join-Path $RootDir '.godot\global_script_class_cache.cfg'
 if (-not (Test-Path $CacheFile)) {
-    & $GodotBin --headless --audio-driver Dummy --path $RootDir --import --quit | Out-Null
+    $ImportBin = $GodotBin
+    if (Test-Path $GodotConsole) {
+        $ImportBin = $GodotConsole
+    }
+    & $ImportBin --headless --audio-driver Dummy --path $RootDir --import --quit | Out-Null
     if ($LASTEXITCODE -ne 0) {
         throw ("Godot --import failed with exit code {0}" -f $LASTEXITCODE)
     }
